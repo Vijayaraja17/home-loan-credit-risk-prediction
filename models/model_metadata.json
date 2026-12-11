@@ -1,0 +1,23 @@
+{
+    "project": "Home Loan Credit Risk Prediction",
+    "model": "LightGBM",
+    "training_records": 215257,
+    "validation_records": 46127,
+    "testing_records": 46127,
+    "input_features": 171,
+    "transformed_features": 413,
+    "raw_threshold": 0.6632,
+    "calibrated_threshold": 0.164411860842967,
+    "test_roc_auc": 0.779,
+    "test_pr_auc": 0.2643,
+    "calibration_method": "Platt Scaling",
+    "calibrated_brier_score": 0.06664654407288467,
+    "brier_improvement_percentage": 62.52205941933101,
+    "random_state": 42,
+    "production_ready": false,
+    "limitations": [
+        "Demographic fairness disparities",
+        "Further external validation required",
+        "Historical feature timing requires verification"
+    ]
+}
