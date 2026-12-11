@@ -1,0 +1,33 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Sensitive and large datasets
+data/
+datasets/
+*.csv
+*.parquet
+*.zip
+
+# Allow aggregate performance reports
+!reports/*.csv
+
+# Environment secrets
+.env
+.env.*
+
+customer_risk_predictions.csv
+
+final_merged_dataset.csv
