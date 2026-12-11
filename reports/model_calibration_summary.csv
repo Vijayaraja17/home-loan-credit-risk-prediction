@@ -1,0 +1,6 @@
+Metric,Value
+Actual Default Rate,0.08073362672621241
+Average Predicted Score,0.38317430094930166
+Brier Score,0.17782872548568146
+Baseline Brier Score,0.07421570828900828
+Log Loss,0.5318764125712532
