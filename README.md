@@ -1,5 +1,6 @@
 # Home Loan Credit Risk Prediction
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://home-loan-credit-risk-prediction.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3-blue)
 ![Machine Learning](https://img.shields.io/badge/Machine-Learning-orange)
 ![LightGBM](https://img.shields.io/badge/Model-LightGBM-green)
